@@ -1,0 +1,11 @@
+# Local reference textbooks and handbooks (large / copyrighted PDFs)
+*.pdf
+
+# OS, editor, and Python temporary artifacts
+.DS_Store
+Thumbs.db
+Desktop.ini
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
