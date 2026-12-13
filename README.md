@@ -7,7 +7,8 @@
 - [`STUDY_GUIDE.md`](STUDY_GUIDE.md)：全领域原理研究主指南（四大第一性原理统一地图、基础设施五张物理底牌、七模块精确章节裁剪与 LLM 静默 Bug 审计验收单）。
 - [`BOOK_CATALOG_AND_TOC.md`](BOOK_CATALOG_AND_TOC.md)：本地 5 本核心参考书完整机器提取目录索引。
 - [`notes/`](notes/)：按模块与单元持续沉淀的高密度、零废话、零跳步原理精讲笔记：
-  - [`notes/01A_loss_jacobian_divergences.md`](notes/01A_loss_jacobian_divergences.md)：单元 1A（损失函数最大似然统一构造、雅可比密度变量替换、正/逆 KL vs Wasserstein vs Score 分数匹配）。
+  - [`notes/01A_loss_jacobian_divergences.md`](notes/01A_loss_jacobian_divergences.md)：单元 1A（损失函数最大似然统一构造、雅可比密度变量替换、正/逆 KL vs Wasserstein vs Score 多尺度加噪恢复权重）。
+  - [`notes/01B_spectra_autodiff_gradients_stability.md`](notes/01B_spectra_autodiff_gradients_stability.md)：单元 1B（算子奇异值谱与激活感知低秩近似、JVP/VJP 自动微分显存机制、路径重参数化 vs REINFORCE 期望梯度估计、对偶影子价格与 Online Softmax）。
 
 ## 本地配套参考书清单（已由 `.gitignore` 忽略 `*.pdf`）
 
