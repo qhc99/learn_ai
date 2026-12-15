@@ -10,6 +10,7 @@
   - [`notes/01A_loss_jacobian_divergences.md`](notes/01A_loss_jacobian_divergences.md)：单元 1A（损失函数最大似然统一构造、雅可比密度变量替换、正/逆 KL vs Wasserstein vs Score 多尺度加噪恢复权重）。
   - [`notes/01B_spectra_autodiff_gradients_stability.md`](notes/01B_spectra_autodiff_gradients_stability.md)：单元 1B（算子奇异值谱与激活感知低秩近似、自动微分磁带机制与分段重算/$Hv$ 曲率算子、路径重参数化 vs REINFORCE 期望梯度估计、对偶影子价格与 Online Softmax）。
   - [`notes/01C_latent_elbo_infonce_sampling.md`](notes/01C_latent_elbo_infonce_sampling.md)：单元 1C（指数族最大熵起源与对比学习 InfoNCE 饱和天花板、潜变量 ELBO 无近似恒等式与后验坍缩、长序列重要性采样指数方差灾难与 Langevin 动力学）。
+  - [`notes/01D_continuous_dynamics_sde_flow_matching.md`](notes/01D_continuous_dynamics_sde_flow_matching.md)：单元 1D（Neural ODE 瞬时散度迹与伴随法、Itô SDE 与 Fokker–Planck 统一逆时 SDE 及概率流 ODE、Tweedie 去噪分数恒等式、条件流匹配 Flow Matching 与路径曲率）。
 
 ## 本地配套参考书清单（已由 `.gitignore` 忽略 `*.pdf`）
 
