@@ -1,21 +1,21 @@
 # learn_ai — 全领域深度学习与现代生成式 AI 原理研究库
 
-面向 **“全领域核心机制掌控 + 实际工程架构选型/调优排障 + 基础设施物理边界估算 + LLM 代码静默错误审计”** 的系统化学习工作区。
+面向 **“底层核心机制理解 + 架构选型与系统调优决策 + 基础设施物理边界估算 + LLM 生成代码缺陷审计”** 的系统化学习与笔记库。
 
 ## 目录结构
 
-- [`STUDY_GUIDE.md`](STUDY_GUIDE.md)：全领域原理研究主指南（四大第一性原理统一地图、基础设施五张物理底牌、七模块精确章节裁剪与 LLM 静默 Bug 审计验收单）。
+- [`STUDY_GUIDE.md`](STUDY_GUIDE.md)：全领域原理研究主指南（四大第一性原理统一框架、基础设施五项物理边界、七模块教材阅读路由与代码审计验收清单）。
 - [`BOOK_CATALOG_AND_TOC.md`](BOOK_CATALOG_AND_TOC.md)：本地 5 本核心参考书完整机器提取目录索引。
-- [`notes/`](notes/)：按模块持续沉淀的高信息密度、零无用推导、强工程决策锚定精讲笔记：
-  - [`notes/01A_loss_jacobian_divergences.md`](notes/01A_loss_jacobian_divergences.md)：单元 1A（损失函数最大似然统一构造、雅可比密度变量替换、正/逆 KL vs Wasserstein vs 多尺度加噪分数平滑）。
-  - [`notes/01B_spectra_autodiff_gradients_stability.md`](notes/01B_spectra_autodiff_gradients_stability.md)：单元 1B（算子奇异值谱与激活感知低秩近似、自动微分磁带机制与分段重算/$Hv$ 曲率算子、路径重参数化 vs REINFORCE、Online Softmax）。
-  - [`notes/01C_latent_elbo_infonce_sampling.md`](notes/01C_latent_elbo_infonce_sampling.md)：单元 1C（指数族与对比学习 InfoNCE $\ln K$ 饱和边界、潜变量 ELBO 与后验坍缩、长序列重要性采样指数方差爆炸与 Langevin 采样）。
-  - [`notes/01D_continuous_dynamics_sde_flow_matching.md`](notes/01D_continuous_dynamics_sde_flow_matching.md)：单元 1D 工程决策精简版（连续多解生成选型 `Flow Matching` vs 传统扩散、推理 `ODE vs SDE` 开关、`prediction_type` 故障排障与 10 秒代码审计）。
-  - [`notes/02_modern_optimization_and_scaling.md`](notes/02_modern_optimization_and_scaling.md)：模块 2（`AdamW` vs `Muon` 谱正交优化器与分区禁用红线、`WSD` 分支续训调度、稳定性边缘与 `Loss Spike` 抢救、临界 Batch Size 防烧卡定律、`μP` 跨尺度零样本调参）。
+- [`notes/`](notes/)：按模块沉淀的核心机制与工程决策精讲笔记：
+  - [`notes/01A_loss_jacobian_divergences.md`](notes/01A_loss_jacobian_divergences.md)：单元 1A（最大似然损失构造、雅可比密度变量替换、正/逆向 KL 散度、Wasserstein 最优传输与多尺度高斯分数平滑）。
+  - [`notes/01B_spectra_autodiff_gradients_stability.md`](notes/01B_spectra_autodiff_gradients_stability.md)：单元 1B（算子奇异值谱与激活感知低秩近似、自动微分计算图与分段激活重算/$Hv$ 二阶算子、路径重参数化与 REINFORCE、Online Softmax 数值稳定机制）。
+  - [`notes/01C_latent_elbo_infonce_sampling.md`](notes/01C_latent_elbo_infonce_sampling.md)：单元 1C（指数族分布与对比学习 InfoNCE $\ln K$ 互信息上界、潜变量 ELBO 恒等式与后验坍缩、长序列重要性采样指数方差增长与 Langevin 动力学）。
+  - [`notes/01D_continuous_dynamics_sde_flow_matching.md`](notes/01D_continuous_dynamics_sde_flow_matching.md)：单元 1D（连续生成建模选型：`Flow Matching / Rectified Flow` 机制、推理阶段 `ODE` 与 `SDE` 求解器边界、`prediction_type` 端点数值特性与代码审计契约）。
+  - [`notes/02_modern_optimization_and_scaling.md`](notes/02_modern_optimization_and_scaling.md)：模块 2（`AdamW` 与 `Muon` 谱正交优化器选型及分区规范、`WSD` 学习率调度与检查点分支、稳定性边缘与损失尖峰防护、临界批量定律、`μP` 跨尺度零样本超参迁移）。
 
 ## 本地配套参考书清单（已由 `.gitignore` 忽略 `*.pdf`）
 
-在新设备克隆本仓库后，可将以下 5 本 PDF 放入根目录与指南页码一一对应：
+在新设备克隆本仓库后，可将以下 5 本 PDF 放入根目录与指南章节一一对应：
 
 1. `Dive-into-Deep-Learning-pytorch.pdf` — *Dive into Deep Learning* (PyTorch 最新版，2026-12 编译，3,251 页)，官方直链：`https://d2l.ai/pdf/Dive-into-Deep-Learning-pytorch.pdf`
 2. `UnderstandingDeepLearning_02_09_26_C.pdf` — Simon J.D. Prince, *Understanding Deep Learning* (MIT Press, 2026-02 版)，官方主页：`https://udlbook.github.io/udlbook/`
