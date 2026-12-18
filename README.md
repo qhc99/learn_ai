@@ -12,7 +12,7 @@
   - [`notes/01C_latent_elbo_infonce_sampling.md`](notes/01C_latent_elbo_infonce_sampling.md)：单元 1C（指数族分布与对比学习 InfoNCE $\ln K$ 互信息上界、潜变量 ELBO 恒等式与后验坍缩、长序列重要性采样指数方差增长与 Langevin 动力学）。
   - [`notes/01D_continuous_dynamics_sde_flow_matching.md`](notes/01D_continuous_dynamics_sde_flow_matching.md)：单元 1D（连续生成建模选型：`Flow Matching / Rectified Flow` 机制、推理阶段 `ODE` 与 `SDE` 求解器边界、`prediction_type` 端点数值特性与代码审计契约）。
   - [`notes/02_modern_optimization_and_scaling.md`](notes/02_modern_optimization_and_scaling.md)：模块 2（`AdamW` 与 `Muon` 谱正交优化器选型及分区规范、`WSD` 学习率调度与检查点分支、稳定性边缘与损失尖峰防护、临界批量定律、`μP` 跨尺度超参迁移与长程训练非饱和稳态机制）。
-  - [`notes/QA_core_mechanisms_and_intuitions.md`](notes/QA_core_mechanisms_and_intuitions.md)：跨模块核心机制与延伸问答集（全库历史问答索引、三类核心矩阵特征值谱如何决定模型表现、`PPO` 与 `GRPO` 架构显存及机制对比）。
+  - [`notes/QA_core_mechanisms_and_intuitions.md`](notes/QA_core_mechanisms_and_intuitions.md)：跨模块核心机制与延伸问答集（全库历史问答索引、三类核心矩阵特征值谱如何决定模型表现、`PPO` 与 `GRPO` 架构显存对比、LoRA 秩维度 $r$ 选型准则与谱截断拐点诊断）。
 
 ## 本地配套参考书清单（已由 `.gitignore` 忽略 `*.pdf`）
 
