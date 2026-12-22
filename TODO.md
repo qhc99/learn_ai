@@ -4,4 +4,4 @@
 - learned skills from those materials (this repo)
     - create date and source (for authority)
     - valid conditions/scenorio (use in the right way)
-2. collect more learning materials/books/papers/tutorials/blogs and learn with llm interactivly
+2. collect more learning materials/books/papers(loop transformer)/tutorials/blogs and learn with llm interactivly
