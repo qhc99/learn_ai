@@ -13,6 +13,7 @@
   - [`notes/01D_continuous_dynamics_sde_flow_matching.md`](notes/01D_continuous_dynamics_sde_flow_matching.md)：单元 1D（连续生成建模选型：`Flow Matching / Rectified Flow` 机制、推理阶段 `ODE` 与 `SDE` 求解器边界、`prediction_type` 端点数值特性与代码审计契约）。
   - [`notes/02_modern_optimization_and_scaling.md`](notes/02_modern_optimization_and_scaling.md)：模块 2（`AdamW` 与 `Muon` 谱正交优化器选型及分区规范、`WSD` 学习率调度与检查点分支、稳定性边缘与损失尖峰防护、临界批量定律、`μP` 跨尺度超参迁移与长程训练非饱和稳态机制）。
   - [`notes/03A_tokens_rope_flashattention_circuits.md`](notes/03A_tokens_rope_flashattention_circuits.md)：单元 3A（分词与解码采样策略、`RoPE` 分频旋转与 `ABF / YaRN` 超长上下文外推、`FlashAttention` 片上分块与带宽边界、双层归纳头电路与 `Attention Sink` 流式缓存契约）。
+  - [`notes/03B_transformer_kvcache_scaling_moe.md`](notes/03B_transformer_kvcache_scaling_moe.md)：单元 3B（`Pre-RMSNorm` 与 `SwiGLU` 门控块、`KV Cache` 带宽墙与 `GQA / DeepSeek MLA` 矩阵吸收及解耦 `RoPE`、`Chinchilla` 对比推理优先过度训练、`MoE` 路由坍缩与无辅助损失动态偏置均衡）。
   - [`notes/QA_core_mechanisms_and_intuitions.md`](notes/QA_core_mechanisms_and_intuitions.md)：跨模块核心机制与延伸问答集（全库历史问答索引、三类核心矩阵特征值谱与模型表现、`PPO` 与 `GRPO` 显存机制对比、LoRA 秩维度 $r$ 选型准则、六大经典架构家族淘汰边界与现代系统复用图谱）。
 
 ## 本地配套参考书清单（已由 `.gitignore` 忽略 `*.pdf`）
