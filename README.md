@@ -14,6 +14,7 @@
   - [`notes/02_modern_optimization_and_scaling.md`](notes/02_modern_optimization_and_scaling.md)：模块 2（`AdamW` 与 `Muon` 谱正交优化器选型及分区规范、`WSD` 学习率调度与检查点分支、稳定性边缘与损失尖峰防护、临界批量定律、`μP` 跨尺度超参迁移与长程训练非饱和稳态机制）。
   - [`notes/03A_tokens_rope_flashattention_circuits.md`](notes/03A_tokens_rope_flashattention_circuits.md)：单元 3A（`Byte-Level BPE` 分词账本与 `Min-p / Top-p` 截断、`RoPE` 二维矩阵消元与 `ABF / YaRN` 分频外推、`FlashAttention` 片上分子分母流式重缩放算例、双层归纳头电路与 `Attention Sink` 流式缓存契约）。
   - [`notes/03B_transformer_kvcache_scaling_moe.md`](notes/03B_transformer_kvcache_scaling_moe.md)：单元 3B（`Pre-RMSNorm` 与 `SwiGLU` 门控块、`KV Cache` 带宽墙与 `GQA / DeepSeek MLA` 矩阵吸收及解耦 `RoPE`、`Chinchilla` 对比推理优先过度训练、`MoE` 路由坍缩与无辅助损失动态偏置均衡）。
+  - [`notes/03C_ssm_mamba_deltanet_hybrid.md`](notes/03C_ssm_mamba_deltanet_hybrid.md)：单元 3C（结合律并行前缀扫描、`S4D` 连续离散化与 `Mamba` 选择性步长门控、矩阵状态对偶 `Mamba-2 SSD / GLA` 分块并行、在线回归记忆擦写 `Gated DeltaNet`、固定状态鸽巢原理回溯下界与 `7:1 Hybrid` 混合架构）。
   - [`notes/QA_core_mechanisms_and_intuitions.md`](notes/QA_core_mechanisms_and_intuitions.md)：跨模块核心机制与延伸问答集（全库历史问答索引、三类核心矩阵特征值谱与模型表现、`PPO` 与 `GRPO` 显存机制对比、LoRA 秩维度 $r$ 选型准则、六大经典架构家族淘汰边界与现代系统复用图谱）。
 
 ## 本地配套参考书清单（已由 `.gitignore` 忽略 `*.pdf`）
